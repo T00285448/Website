@@ -6,17 +6,24 @@
            width:20em;}
    .floatclear1{clear:both;}
    .center1{text-align:center;}
+ 
      .footer1{position:fixed;
               bottom:0em;
               left:0em;
               width:100%;}
     body{background-color:#FFFDD0;}
-    .background1 a{padding: 5em;}
+    .background1 a{
+    padding-top:3em;
+    padding: 5em;}
     a:link{color:#f4d03f;}
     a:visited{color:white;}
     a:hover{color:blue;}
     .color1{color:#800020;}
     .color2{color:white;}
+    .background2{background-color:#800020;
+    height:5em;
+    padding-top:3.5em;}
+   .background2 a{
+    padding-top:3em;
+    padding: 5em;}
     
-    
-   
